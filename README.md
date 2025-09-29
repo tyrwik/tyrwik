@@ -1,6 +1,6 @@
 ## Hej, jag heter Tyra👋
 
-Jag studerar webbutveckling mittuniversitetet
+Jag studerar webbutveckling på mittuniversitetet
 
 ## Kurser jag läser just nu:
 - Webbutveckling 1
