@@ -1,5 +1,10 @@
-## Hi there 👋
+## Hej, jag heter Tyra👋
 
+Jag studerar webbutveckling mittuniversitetet
+
+## Kurser jag läser just nu:
+- Webbutveckling 1
+- Introduktion till programmering i JavaScript
 <!--
 **tyrwik/tyrwik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
